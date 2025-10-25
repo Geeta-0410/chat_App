@@ -18,13 +18,13 @@ Highlights:
 ### Setup .env file
 
 ```js
-MONGODB_URI=...
+MONGODB_URI=mongodb+srv://geetachahar43_db_user:oZ4yfChNhVVCPTUt@cluster0.h0omgeo.mongodb.net/
 PORT=5001
-JWT_SECRET=...
+JWT_SECRET="kjfwkfhfvasbfklkfbeikdhfbasjkfsdfikfb"
 
-CLOUDINARY_CLOUD_NAME=...
-CLOUDINARY_API_KEY=...
-CLOUDINARY_API_SECRET=...
+CLOUDINARY_CLOUD_NAME=dlvlowpp8
+CLOUDINARY_API_KEY=11486744141444
+CLOUDINARY_API_SECRET=HP7aD9cisPOT-yxF4msB5JpmjxA
 
 NODE_ENV=development
 ```
@@ -40,3 +40,4 @@ npm run build
 ```shell
 npm start
 ```
+
